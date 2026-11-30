@@ -7,13 +7,13 @@
 ### 📓 周记
 
 <!-- DIARY_START -->
-📚 **5** 个年份合集 · 📝 **184** 篇 · ✍️ **202,109** 字
+📚 **5** 个年份合集 · 📝 **219** 篇 · ✍️ **181,431** 字
 
 📅 最近更新：
 
-- [2026-11-23 11:21](https://github.com/volatile-Quartz/Dr_Wunderkammer/blob/master/my-diary/Diary-2026/48_2026-11-23 11-21.md)
+- [第49周（2026.11.30-2026.12.06）](https://github.com/volatile-Quartz/Dr_Wunderkammer/blob/master/my-diary/Diary-2026/49_第49周（2026.11.30-2026.12.06）.md)
+- [第48周（2026.11.23-2026.11.29）超级海狸月](https://github.com/volatile-Quartz/Dr_Wunderkammer/blob/master/my-diary/Diary-2026/48_第48周（2026.11.23-2026.11.29）超级海狸月.md)
 - [第47周（2026.11.16-2026.11.22）](https://github.com/volatile-Quartz/Dr_Wunderkammer/blob/master/my-diary/Diary-2026/47_第47周（2026.11.16-2026.11.22）.md)
-- [第46周（2026.11.09-2026.11.15）](https://github.com/volatile-Quartz/Dr_Wunderkammer/blob/master/my-diary/Diary-2026/46_第46周（2026.11.09-2026.11.15）.md)
 
 → [进入 Dr_Wunderkammer →](https://github.com/volatile-Quartz/Dr_Wunderkammer)
 <!-- DIARY_END -->
@@ -35,9 +35,9 @@
 <!-- WHATPULSE_START -->
 | ⌨️ 键盘 | 🖱️ 鼠标 | 🔄 滚动 | 🖲️ 移动距离 | ⬇️ 下载 | ⬆️ 上传 | ⏱️ 使用时长 | 📡 上报次数 |
 |:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|:-------:|
-| 12.3M | 16.9M | 11.2M | 931mi | 19.62TB | 29.75TB | 5年12周 | 9.7K |
+| 12.5M | 17M | 11.3M | 945mi | 19.79TB | 29.80TB | 5年16周 | 10K |
 
-*更新于 2026/11/23 19:30:31 · [进入 WhatPulse →](https://whatpulse.org/u/volatileQuartz)*
+*更新于 2026/12/7 20:23:31 · [进入 WhatPulse →](https://whatpulse.org/u/volatileQuartz)*
 <!-- WHATPULSE_END -->
 
 ### 🎵 音乐世界（Last.fm）
@@ -45,7 +45,7 @@
 <!-- LASTFM_START -->
 | 🎧 播放 | 🎤 歌手 | 💿 专辑 | 🎶 歌曲 |
 |:-------:|:-------:|:-------:|:-------:|
-| 90,544 | 21,193 | 22,104 | 67,801 |
+| 91,052 | 21,332 | 22,179 | 68,215 |
 
-*更新于 2026/11/23 19:30:32 · [进入 Last.fm →](https://www.last.fm/user/volatile-Quartz)*
+*更新于 2026/11/30 20:39:23 · [进入 Last.fm →](https://www.last.fm/user/volatile-Quartz)*
 <!-- LASTFM_END -->
